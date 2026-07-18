@@ -58,6 +58,5 @@ chart chunk only loads when the trainer's visual tab is opened.
 ## Deploy
 
 The build emits a static `dist/` with relative asset paths (`base: './'`), so it
-works from any static host or subpath — Vercel, Netlify, GitHub Pages, or any
-file/CDN host. Point the host at `npm run build` with `dist/` as the output
-directory.
+works from any subpath (Vercel). Point the host at `npm run build` with `dist/`
+as the output directory.
