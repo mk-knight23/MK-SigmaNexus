@@ -1,3 +1,5 @@
+![MK-SigmaNexus — project banner](assets/banner.svg)
+
 # Sigma Nexus — Range-Sum Game & Trainer
 
 A browser game built around arithmetic range sums. Race a timer to add up a
